@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","21655","languageCanBeChanged","","Tue Dec 22 07:27:55 UTC 2026","failed","Tue Dec 22 07:28:17 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","languageCanBeChanged"
-"","6843","navigationThroughTopMenu","","Tue Dec 22 07:28:17 UTC 2026","failed","Tue Dec 22 07:28:24 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","navigationThroughTopMenu"
-"","6859","mainPageShouldBeOpened","","Tue Dec 22 07:28:24 UTC 2026","failed","Tue Dec 22 07:28:31 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","mainPageShouldBeOpened"
+"","8300","navigationThroughTopMenu","","Wed Dec 23 07:01:33 UTC 2026","failed","Wed Dec 23 07:01:42 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","navigationThroughTopMenu"
+"","24266","languageCanBeChanged","","Wed Dec 23 07:01:09 UTC 2026","failed","Wed Dec 23 07:01:33 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","languageCanBeChanged"
+"","8265","mainPageShouldBeOpened","","Wed Dec 23 07:01:42 UTC 2026","failed","Wed Dec 23 07:01:50 UTC 2026","","org.example.tests.UiTesting","org.example.tests.UiTesting","mainPageShouldBeOpened"
